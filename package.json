@@ -1,0 +1,26 @@
+{
+  "name": "carbon_trading",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000C\u0000A\u0000R\u0000B\u0000O\u0000N\u0000_\u0000T\u0000R\u0000A\u0000D\u0000I\u0000N\u0000G\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AKLAVYA12/CARBON_TRADING.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AKLAVYA12/CARBON_TRADING/issues"
+  },
+  "homepage": "https://github.com/AKLAVYA12/CARBON_TRADING#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-openid-connect": "^2.19.2"
+  }
+}
