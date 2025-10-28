@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile | Carbon Credit Platform</title>
+    <link rel="stylesheet" href="/style.css"> <!-- under development -->
+</head>
+
+<body>
+<h1>Carbon Credit Platform</h1>
+<h2>User Profile</h2>
+
+<p><strong>Name:</strong> <%= user.name %></p>
+<p><strong>Email:</strong> <%= user.email %></p>
+
+<% if (user.picture) { %>
+<img src="<%= user.picture %>" alt="Profile" width="80">
+<% } %>
+
+<br><br>
+
+<a href="/logout">Logout</a>
+
+    <button type="submit" id="connect">Connect to MetaMask</button>
+
+<script src="https://cdn.jsdelivr.net/npm/web3@latest/dist/web3.min.js"></script>
+<script type="module" src="/connecting_meta.js"></script>
+</body>
+</html>
